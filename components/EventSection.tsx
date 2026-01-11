@@ -54,14 +54,14 @@ export default function EventSection() {
   ];
 
   return (
-    <section id="event" className="py-16 bg-gradient-to-br from-blue-600 to-purple-700">
+    <section id="event" className="py-16 bg-gradient-to-br from-[#1d3132] to-[#74ab96]">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           {/* Alert Badge */}
           <div className="flex items-center justify-center mb-8">
-            <div className="px-4 py-2 bg-red-500/20 backdrop-blur-sm rounded-full">
+            <div className="px-4 py-2 bg-[#74ab96]/20 backdrop-blur-sm rounded-full">
               <span className="flex items-center text-white font-semibold">
-                <span className="w-2 h-2 bg-red-400 rounded-full mr-2 animate-pulse"></span>
+                <span className="w-2 h-2 bg-[#74ab96] rounded-full mr-2 animate-pulse"></span>
                 🚨 Upcoming Episode
               </span>
             </div>
@@ -73,7 +73,7 @@ export default function EventSection() {
               {/* Use your actual image here */}
               <div className="relative w-full h-full">
                 {/* Fallback in case image doesn't load */}
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-800/90 to-purple-900/90 flex items-center justify-center">
+                <div className="absolute inset-0 bg-gradient-to-r from-[#1d3132]/90 to-[#74ab96]/90 flex items-center justify-center">
                   <div className="text-center text-white p-8">
                     <div className="text-6xl mb-4">🚀</div>
                     <h1 className="text-4xl font-bold mb-4">Ayrese Tech Show</h1>
@@ -92,7 +92,7 @@ export default function EventSection() {
                 />
                 
                 {/* Dark overlay for better text contrast */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1d3132]/70 via-[#1d3132]/40 to-transparent" />
                 
                 {/* Text overlay on image */}
                 <div className="absolute bottom-0 left-0 right-0 p-6">
@@ -131,44 +131,44 @@ export default function EventSection() {
                 </div>
               </div>
 
-              {/* Guest Card - Updated with image details */}
+              {/* Guest Card */}
               <div className="bg-white rounded-xl p-6 mb-8">
                 <div className="flex flex-col md:flex-row items-start md:items-center gap-6">
-                  {/* Guest Info from Image */}
+                  {/* Guest Info */}
                   <div className="flex-grow">
                     <div className="mb-4">
-                      <h3 className="text-2xl font-bold text-gray-800 mb-2">Abigiya Fikremariam</h3>
-                      <p className="text-blue-600 font-semibold text-lg">
+                      <h3 className="text-2xl font-bold text-[#1d3132] mb-2">Abigiya Fikremariam</h3>
+                      <p className="text-[#74ab96] font-semibold text-lg">
                         Project Delivery Manager at Automate Tech Solution
                       </p>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                      <div className="bg-blue-50 p-4 rounded-lg">
+                      <div className="bg-[#74ab96]/10 p-4 rounded-lg border border-[#74ab96]/20">
                         <div className="flex items-center mb-2">
-                          <Calendar className="w-5 h-5 text-blue-600 mr-2" />
-                          <span className="font-semibold text-gray-800">Date</span>
+                          <Calendar className="w-5 h-5 text-[#1d3132] mr-2" />
+                          <span className="font-semibold text-[#1d3132]">Date</span>
                         </div>
-                        <p className="text-gray-700">Tuesday, January 13, 2026</p>
+                        <p className="text-[#1d3132]">Tuesday, January 13, 2026</p>
                       </div>
                       
-                      <div className="bg-purple-50 p-4 rounded-lg">
+                      <div className="bg-[#1d3132]/10 p-4 rounded-lg border border-[#1d3132]/20">
                         <div className="flex items-center mb-2">
-                          <Clock className="w-5 h-5 text-purple-600 mr-2" />
-                          <span className="font-semibold text-gray-800">Time</span>
+                          <Clock className="w-5 h-5 text-[#1d3132] mr-2" />
+                          <span className="font-semibold text-[#1d3132]">Time</span>
                         </div>
-                        <p className="text-gray-700">9:00 PM (ማታ 3:00)</p>
+                        <p className="text-[#1d3132]">9:00 PM (ማታ 3:00)</p>
                       </div>
                     </div>
                     
-                    <p className="text-gray-600">
+                    <p className="text-[#1d3132]/80">
                       Abigiya Fikremariam is a Project Delivery Manager with strong experience in bridging business goals and technical execution. She works closely with clients, stakeholders, and technical teams to plan projects, manage risks, define product specifications, and ensure successful delivery of tech products from idea to execution.
                     </p>
                   </div>
                   
                   {/* Company Logo/Info */}
                   <div className="flex-shrink-0">
-                    <div className="w-48 h-48 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl p-4 flex flex-col items-center justify-center">
+                    <div className="w-48 h-48 bg-gradient-to-br from-[#1d3132] to-[#74ab96] rounded-xl p-4 flex flex-col items-center justify-center">
                       <div className="text-4xl mb-4">⚡</div>
                       <h4 className="text-white font-bold text-xl mb-2">Automate Tech Solution</h4>
                       <p className="text-white/80 text-center text-sm">Innovating Business Solutions</p>
@@ -218,7 +218,7 @@ export default function EventSection() {
               </div>
 
               {/* Countdown Timer */}
-              <div className="bg-black/20 rounded-xl p-6 mb-8">
+              <div className="bg-[#1d3132]/40 rounded-xl p-6 mb-8">
                 <h3 className="text-xl font-bold text-white text-center mb-4">Live Event Starts In</h3>
                 <div className="flex justify-center space-x-4">
                   <TimeUnit value={timeLeft.days} label="Days" />
@@ -237,7 +237,7 @@ export default function EventSection() {
                   href="https://t.me/eventinaddis?livestream"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-green-500 to-teal-600 text-white font-bold rounded-full text-lg hover:scale-105 transition-transform duration-300 shadow-2xl"
+                  className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#1d3132] to-[#74ab96] text-white font-bold rounded-full text-lg hover:scale-105 transition-transform duration-300 shadow-2xl"
                 >
                   <MessageCircle className="w-6 h-6 mr-3" />
                   Join Telegram Live Session
@@ -262,8 +262,8 @@ export default function EventSection() {
 
           {/* Call to Action */}
           <div className="text-center mt-10">
-            <div className="inline-flex items-center space-x-2 bg-yellow-500/20 backdrop-blur-sm px-6 py-3 rounded-full">
-              <span className="text-yellow-300 font-bold">📅 Don't miss this insightful session, mark your calendar!</span>
+            <div className="inline-flex items-center space-x-2 bg-[#74ab96]/20 backdrop-blur-sm px-6 py-3 rounded-full">
+              <span className="text-white font-bold">📅 Don't miss this insightful session, mark your calendar!</span>
             </div>
           </div>
         </div>
